@@ -1,17 +1,12 @@
 ---
-title: ""
+title: "Curriculum vitae"
 page-layout: full
-format:
-  html:
-    css: custom2.scss
+body-classes: hide-title
+toc: false
 ---
 
-```{=html}
-<iframe 
-  src="/static/files/CV_2025.pdf" 
-  width="600px" 
-  height="1000px" 
-  style="border: none;">
-</iframe>
-```
+<p><a class="button" href="../static/files/CV_2025.pdf">Open the full CV (PDF)</a></p>
 
+```{=html}
+<iframe class="cv-pdf" src="../static/files/CV_2025.pdf#navpanes=0&amp;view=FitH" title="Full CV (PDF)" loading="lazy"></iframe>
+```

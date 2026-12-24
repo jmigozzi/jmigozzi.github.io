@@ -5,17 +5,24 @@ project:
     - "*.qmd"
     - "xvdefrance/index.qmd"
     - "rwcsquads2023/index.qmd"
+    - "maps/*.qmd"
+  resources:
+    - "maps/data/*"
+    - "maps/lib/*"
+    - "maps/rugby.js"
 
 description-meta: "Julien Migozzi's personal website."
 
 website:
   title: "Julien Migozzi"
+  site-url: https://jmigozzi.github.io
   description: "Website of Julien Migozzi"
   search: false
+  open-graph: true
+  image: static/img/portrait.jpg
+  image-alt: "Portrait of Julien Migozzi"
   navbar:
-    left:
-      - text: "Julien Migozzi, PhD"
-        href: /
+    title: "Julien Migozzi"
     right:
       - href: index.qmd
         text: Home
@@ -31,9 +38,8 @@ website:
         text: Media
       - href: cv/index.qmd
         text: CV
-    title: false
   page-footer:
-    center: "Made with [quarto](https://quarto.org) - © Julien Migozzi"
+    center: "Made with [Quarto](https://quarto.org) · © Julien Migozzi"
   google-analytics:
     tracking-id: "G-DM8RWDZ57L"
     storage: none
@@ -44,6 +50,5 @@ execute:
 
 format:
   html:
-    css: custom.css
-    include-in-header: fontawesome.html
+    css: academic.css
     fontsize: 1rem

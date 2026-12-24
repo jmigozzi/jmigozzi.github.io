@@ -1,0 +1,34 @@
+/* Rugby maps: map, controls and bar lists. Fonts and colours come from academic.css. */
+.map-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 0.75rem 1.75rem; margin: 2rem 0 0.75rem; font-family: var(--sans); }
+.map-controls label { display: grid; gap: 0.15rem; }
+.map-controls input[type=range] { width: 14rem; max-width: 80vw; height: 1.75rem; accent-color: #2166ac; }
+.map-controls select, .map-controls button, .more-button { font: inherit; font-family: var(--sans); color: var(--ink); background: #fff; border: 1px solid #a9b3ae; border-radius: 3px; padding: 0.45rem 0.8rem; min-height: 2.75rem; }
+.map-controls button:hover, .more-button:hover { border-color: var(--ink); }
+.map-buttons { display: flex; gap: 0.5rem; }
+main section.level2 > h2.anchored { margin-top: 2.75rem !important; }
+#map { height: clamp(320px, 58vh, 560px); background: #fff; border: 1px solid var(--line); font-family: var(--sans); z-index: 0; }
+#map .leaflet-popup-content, #map .leaflet-tooltip { font-family: var(--sans); font-size: 0.9375rem; line-height: 1.35; }
+#map .leaflet-popup-content ul { list-style: none; padding: 0; margin: 0.4rem 0 0; }
+#map .leaflet-popup-content li { margin-bottom: 0.4rem; }
+#map .leaflet-popup-content a { color: var(--ink); }
+.map-note { font-family: var(--sans); font-size: 1rem; color: var(--muted); margin: 0.6rem 0 0; }
+.map-note.touch { display: none; }
+@media (pointer: coarse) { .map-note.touch { display: block; } }
+.map-summary { font-family: var(--sans); font-weight: 600; margin: 0 0 0.6rem; }
+.key { display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 50%; margin: 0 0.35rem 0 0; }
+.key + .key, .key-gap { margin-left: 1.25rem; }
+.bar-grid { display: grid; gap: 0 3rem; }
+.bar-grid h2.anchored, .bar-grid h3 { font-size: 1.125rem; }
+.bars { list-style: none; padding: 0; margin: 0 0 0.75rem; font-family: var(--sans); font-size: 1rem; }
+.bars li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 2.75rem; gap: 0.6rem; align-items: center; padding: 0.16rem 0; line-height: 1.25; margin: 0; }
+.bars i { height: 0.7rem; }
+.bars b { display: block; height: 100%; background: #2166ac; border-radius: 0 3px 3px 0; }
+.bars em { font-style: normal; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (min-width: 900px) { .bar-grid.two { grid-template-columns: 1fr 1fr; } .bar-grid.three { grid-template-columns: repeat(3, 1fr); gap: 0 2.25rem; } .bar-grid.three .bars li { grid-template-columns: 8rem minmax(0, 1fr) 2rem; } }
+.player-table { overflow-x: auto; margin-bottom: 0.75rem; }
+.player-table table { width: 100%; min-width: 46rem; border-collapse: collapse; font-family: var(--sans); font-size: 1rem; }
+.player-table th { text-align: left; font-weight: 600; border-bottom: 1px solid var(--muted); padding: 0.4rem 0.9rem 0.4rem 0; }
+.player-table td { border-bottom: 1px solid var(--line); padding: 0.4rem 0.9rem 0.4rem 0; vertical-align: top; }
+.player-table a { color: var(--ink); text-decoration-color: #a9b3ae; }
+@media (max-width: 600px) { #map { height: 320px; } }
+.key-label { white-space: nowrap; margin-right: 1.25rem; }

@@ -1,24 +1,25 @@
 ---
-title: ""
+title: "Teaching"
 page-layout: full
+body-classes: hide-title
 toc: false
 ---
 
 <div class="teaching-list">
 
-### University of Cambridge
+## University of Cambridge
 
 - "Technology, AI, and Development", [MPhil in Development Studies](https://www.postgraduate.study.cam.ac.uk/courses/directory/podvmpmdv).
 - "Becoming a mixed-method scholar", [DPhil in Development Studies](https://www.devstudies.cam.ac.uk/studywithus/phd-in-development-studies).
 - "The Politics of Development", [Human, Social and Political Sciences](https://www.hsps.cam.ac.uk/), undergraduate curriculum.
 
 
-### University of Oxford (2021 - 2025)
+## University of Oxford (2021–2025)
 
 Guest lectures for the [MSc in Sustainable Urban Development](https://www.ox.ac.uk/admissions/graduate/courses/msc-sustainable-urban-development).
 
 
-### Ecole Normale Supérieure, Paris (2017–2021)
+## École Normale Supérieure, Paris (2017–2021)
 
 - Economic and urban geography, Master in Geography
 - Mapping and spatial analysis with R, Master in Quantitative Social Sciences
@@ -26,13 +27,13 @@ Guest lectures for the [MSc in Sustainable Urban Development](https://www.ox.ac.
 - Introduction to urban fieldwork, undergraduate and graduate level
 - Masterclass "[Digital Technologies in the African city](https://jmigozzi.github.io/masterclass/)"
 
-  *A 10-day graduate masterclass in partnership with the Ecole Normale Supérieure and the African Center for Cities, with participants from Nigeria, France and South Africa. The program featured guest speakers, collective workshops, site visits, and participant-led research projects.*
+  *A 10-day graduate masterclass in partnership with the École Normale Supérieure and the African Center for Cities, with participants from Nigeria, France and South Africa. The program featured guest speakers, collective workshops, site visits, and participant-led research projects.*
 
 - Masterclass "Researching urban public spaces"
 
-  *A 10-day graduate masterclass organized by the Ecole Normale Supérieure (France), the Universities of Lagos (Nigeria) and the French Institute for Research in Africa (Nigeria). The program featured guest speakers, collective workshops, site visits, and participant-led research projects.*
+  *A 10-day graduate masterclass organized by the École Normale Supérieure (France), the Universities of Lagos (Nigeria) and the French Institute for Research in Africa (Nigeria). The program featured guest speakers, collective workshops, site visits, and participant-led research projects.*
 
-### University Grenoble Alpes (2014–2017)
+## University Grenoble Alpes (2014–2017)
 
 - Urban geographies of globalisation, Bachelor in Geography and Planning
 - Mainstream policies and grassroots initiatives for local development, Master in Development Studies

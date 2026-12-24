@@ -1,142 +1,239 @@
 ---
-title: ""
-page-layout: article
+title: "Publications"
+page-layout: full
+body-classes: hide-title
 toc: true
 toc-location: right
 toc-depth: 2
 ---
 
+<!-- To add an abstract, paste it on the empty line between <summary>Abstract</summary> and </details>, keeping a blank line above and below. The Abstract button stays hidden while it is empty. -->
+
+<nav class="jump" aria-label="Sections">
+<a href="#peer-reviewed-articles">Peer-reviewed articles</a>
+<a href="#forum-commentary">Forum &amp; commentary</a>
+<a href="#book">Book</a>
+<a href="#book-chapters">Book chapters</a>
+<a href="#phd-dissertation">PhD Dissertation</a>
+<a href="#early-work">Early work</a>
+</nav>
+
 ## Peer-reviewed articles
 
 <div class="pub">
-<p class="pub-title">Platform freedom: Financial subjectivity at the nexus of investment and social media</p>
-<p class="pub-venue">With Desiree Fields.<br><em>Environment and Planning A: Economy and Space</em>, 2026</p>
-<p class="pub-links"><a href="https://doi.org/10.1177/0308518X261429864">Journal</a></p>
+<p class="pub-year">2026</p>
+<p class="pub-title"><a href="https://doi.org/10.1177/0308518X261429864">Platform freedom: Financial subjectivity at the nexus of investment and social media</a></p>
+<p class="pub-venue">With Desiree Fields.<br><em>Environment and Planning A: Economy and Space</em>, 58(5), 718–742</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Platforms enabling individuals to invest in stocks, cryptocurrency, real estate, and other assets have proliferated globally. Meanwhile, narratives of financial freedom and investment content spread rapidly on social media platforms. As platform infrastructures play an increasingly significant role in changing financial markets and mediating individual behaviors and aspirations, we suspect they are also shaping the financial subjectivity of retail investors. Combining qualitative and computational methods, we analyze a large corpus of Reddit conversations to study how individuals navigate social media and investment platforms. We find that the financial subjectivity of retail investors is co-created through investment platforms, where individuals allocate capital and enact their investment decisions, and social media platforms, where they share information and debate and question investment decisions. The effort to claim agency and control financial futures plays out within shifting and stratified infrastructures that are also subject to algorithmic control. In this sense, the goal and practice of financial freedom is “platformed”: exercised through, conditioned by, and fleshed out within platform architectures. Always-on, platform-mediated markets call for further scrutiny and methodological innovations to ground their inner workings and algorithmic logics in everyday life. This paper charts a path to study the production of economic knowledge and the mundane, sociotechnical construction of financial markets in ways that both theoretically acknowledge and methodologically center the role of platforms and digital technologies in circulating capital, constructing assets, and shaping financial subjects.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Situating African FinTech in Global Financial Networks</p>
-<p class="pub-venue">With Dariusz Wójcik.<br> <em>Transactions of the Institute of British Geographers</em>, 51(2), 2026</p>
-<p class="pub-links"><a href="https://doi.org/10.1111/tran.70068">Journal</a></p>
+<p class="pub-year">2026</p>
+<p class="pub-title"><a href="https://doi.org/10.1111/tran.70068">Situating African FinTech in Global Financial Networks</a></p>
+<p class="pub-venue">With Dariusz Wójcik.<br><em>Transactions of the Institute of British Geographers</em>, 51(2), e70068</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Africa has witnessed a FinTech fever, yet these financial dynamics remain largely off the map. To address this gap, this paper explores the geographical patterns of firm creation and investments in African FinTech and how they have evolved since the emergence of FinTech on the continent. Tracing flows of capital across firms, cities and countries, we interpret the geography of investment in African FinTech through the lens of the Global Financial Network (GFN) approach. The analysis, based on a unique purpose-built dataset of African FinTech firms, documents waves of firm creation and investment, starting in South Africa in the 1990s, led by Nigeria in recent years and concentrated in metropolitan areas. Our findings reveal an emerging specialisation in FinTech centres, including Mauritius as a diversified offshore FinTech jurisdiction and Seychelles as an offshore crypto-hub. After documenting the preponderance of non-African investment over cross-border African and domestic origins of funding, we map the networks of FinTech capital flows by subsector and examine institutional, technological and geographical factors, with examples from three Nigerian unicorns. This paper uncovers how FinTech connects Africa's financial centres and offshore jurisdictions with established centres west and east of the continent in a new stage of GFN expansion.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Scoring high, paying up, gating in: middle-class formation and asset inequalities under digital capitalism in South Africa</p>
-<p class="pub-venue"><em>International Journal of Urban and Regional Research</em>, 50: 410-429, 2026</p>
-<p class="pub-links"><a href="https://doi.org/10.1111/1468-2427.70004">Journal</a></p>
+<p class="pub-year">2026</p>
+<p class="pub-title"><a href="https://doi.org/10.1111/1468-2427.70004">Scoring high, paying up, gating in: middle-class formation and asset inequalities under digital capitalism in South Africa</a></p>
+<p class="pub-venue"><em>International Journal of Urban and Regional Research</em>, 50(2), 410–429</p>
+<details class="abstract"><summary>Abstract</summary>
+
+This article examines how modern class dynamics become intertwined with automated classifications and data-driven regimes of value creation under digital capitalism by demonstrating how housing markets shape asset inequalities and middle-class formation in South Africa. Connecting institutional practices of mortgage lending with patterns of urban development and local market interactions, I illustrate how two market filters—affordability and creditworthiness—stratify home-seekers into unequal market outcomes in terms of asset ownership and residential location. Both filters are shaped by automated classifications through the use of credit scores, turning consumer and property data into a new form of asset. Grounding my analysis in Blue Downs, a suburban area of Cape Town, I theorize the middle class as a ‘filtered class’, comprising asset-deprived households that manifest their boundary work by accessing debt-leveraged homeownership in gated estates. By scoring high, paying up and gating in, these households differentiate themselves from the urban poor and the elite, asserting their middle-class status. Middle-class formation results in the production of the ‘mortgaged periphery’—a segmented suburban landscape where physical fences and algorithmic barriers governing the production of and access to housing assets materialize class boundaries in terms of ownership, capital gains, aesthetics and property relationships.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Exploring the spatial segmentation of housing markets from online listings</p>
-<p class="pub-venue">With Abella D., Martínez JH., Mazzoli M., Le Corre T., Alonso-Paulí E., Crespí-Cladera R., Louail T. & Ramasco J.<br> <em>EPJ Data Science</em>, 14(34), 2025</p>
-<p class="pub-links"><a href="https://doi.org/10.1140/epjds/s13688-025-00551-z">Journal</a></p>
-</div>
+<p class="pub-year">2025</p>
+<p class="pub-title"><a href="https://doi.org/10.1140/epjds/s13688-025-00551-z">Exploring the spatial segmentation of housing markets from online listings</a></p>
+<p class="pub-venue">With Abella D., Martínez JH., Mazzoli M., Le Corre T., Alonso-Paulí E., Crespí-Cladera R., Louail T. & Ramasco J.<br><em>EPJ Data Science</em>, 14(1), 34</p>
+<details class="abstract"><summary>Abstract</summary>
 
+The real estate market shows an inherent connection to space. Real estate agencies unevenly operate and specialize across space, price and type of properties, thereby segmenting the market into submarkets. We introduce here a methodology based on multipartite networks to detect the spatial segmentation emerging from data on housing online listings. Considering the spatial information of the listings, we build a bipartite network that connects agencies and spatial units. This bipartite network is projected into a network of spatial units, whose connections account for similarities in the agency ecosystem. We then apply clustering methods to this network to segment markets into spatially-coherent regions, which are found to be robust across different clustering detection algorithms, discretization of space and spatial scales, and across countries with case studies in France and Spain. This methodology addresses the long-standing issue of housing market segmentation, relevant in disciplines such as urban studies and spatial economics, and with implications for policymaking.
 
-<div class="pub">
-<p class="pub-title">The good, the bad and the tenant: Rental platforms renewing racial capitalism in the post-apartheid housing market</p>
-<p class="pub-venue"><em>Environment and Planning D: Society and Space</em>, 42(4), 534–558, 2024</p>
-<p class="pub-links"><a href="https://journals.sagepub.com/doi/10.1177/02637758231195962">Journal</a></p>
-</div>
-
-
-<div class="pub">
-<p class="pub-title">'You should do what India does': FinTech ecosystems in India reshaping the geography of finance</p>
-<p class="pub-venue">With Dariusz Wójcik & Michael Urban.<br> <em>Geoforum</em>, vol. 151, 2024</p>
-<p class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0016718523000465">Journal</a></p>
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Is Apartheid Still Inscribed in South Africa's Spatial Reality?</p>
-<p class="pub-venue"><em>Pouvoirs</em>, 191, 73–94, 2024</p>
-<p class="pub-links"><a href="https://droit.cairn.info/journal-pouvoirs-2024-4-page-73?lang=en&tab=resume">Journal</a></p>
+<p class="pub-year">2024</p>
+<p class="pub-title"><a href="https://journals.sagepub.com/doi/10.1177/02637758231195962">The good, the bad and the tenant: Rental platforms renewing racial capitalism in the post-apartheid housing market</a></p>
+<p class="pub-venue"><em>Environment and Planning D: Society and Space</em>, 42(4), 534–558</p>
+<details class="abstract"><summary>Abstract</summary>
+
+This article examines how racial capitalism intersects with platform capitalism through the rise of rental platforms and corporate landlords in the post-apartheid housing market. Combining 18 months of fieldwork in Cape Town with the spatial analysis of sales and longitudinal census data, I demonstrate how rental platforms enabled the consolidation of the private rental sector and the emergence of corporate landlords through the classification of tenants centered upon credit scoring. To automate tenant screening solutions, rental platforms leveraged and extended the information dragnet knitted by credit bureaus. This dragnet of unprecedented depth and volume is built upon the infrastructures and devices that enabled the for-profit, racial classification of people, housing and neighborhoods during colonialism and apartheid, notably ID numbers. In the context of racialized indebtedness and housing inequalities engineered by racial property regimes, the use of platforms to sort the “good” from the “bad” tenant and manage rental portfolios shifts mechanisms of segregation and reproduces racialized patterns of capital accumulation across the post-apartheid city. The article argues that rental platforms extend the extractive logic of racial capitalism through two joint rentier mechanisms: the transformation of rental housing into a new asset class; the extraction and assetization of rental data.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Digital Technology and the City: New Forms of Urban Segregation in Cape Town?</p>
-<p class="pub-venue"><em>Metropolitics</em>, 2023</p>
-<p class="pub-links"><a href="https://metropolitics.org/Digital-Technology-and-the-City-New-Forms-of-Urban-Segregation-in-Cape-Town.html">Journal</a></p>
+<p class="pub-year">2024</p>
+<p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0016718523000465">'You should do what India does': FinTech ecosystems in India reshaping the geography of finance</a></p>
+<p class="pub-venue">With Dariusz Wójcik & Michael Urban.<br><em>Geoforum</em>, 151, 103720</p>
+<details class="abstract"><summary>Abstract</summary>
+
+This paper explores the potential of FinTech to change the geography of finance and financial centres through a longitudinal and multiscalar analysis of FinTech in India. Using a financial ecology approach, we combine quantitative data on firm creation and funding with insights from corporate interviews to unpack and examine the key elements of the Indian FinTech ecosystem. At the national scale, our results highlight how the export-oriented ICT sector, the implantation of large-scale, open digital infrastructures and enabling regulatory frameworks have enabled and shaped the growth of FinTech as a state-supported, tech-driven “Tech-Fin-State” ecosystem. At a city scale, the paper demonstrates how FinTech transforms India’s financial geography in two directions. First, locational patterns and investment networks have established New Delhi and Bangalore as international FinTech hubs, ahead of Mumbai. Second, the re-intermediation of finance by FinTech firms should be understood as the connection between the two distinct yet complementary ecosystems of Bangalore, India’s FinTech capital, and Mumbai, the incumbent financial capital, while advancing regional integration beyond India.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Urban geographies of financial convergence: situating Indian financial centres across global production and financial networks</p>
-<p class="pub-venue">With Dariusz Wójcik & Michael Urban.<br> <em>Economic Geography</em>, 99(5), 499–525, 2023</p>
-<p class="pub-links"><a href="https://www.tandfonline.com/doi/full/10.1080/00130095.2023.2205584">Journal</a></p>
+<p class="pub-year">2024</p>
+<p class="pub-title"><a href="https://droit.cairn.info/journal-pouvoirs-2024-4-page-73?lang=en&tab=resume">Is Apartheid Still Inscribed in South Africa's Spatial Reality?</a></p>
+<p class="pub-venue"><em>Pouvoirs</em>, 191, 73–94</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Apartheid remains key to comprehending South African society and the spaces within it, but must be considered alongside other factors to understand how these spaces have changed. The spatial configurations inherited from this multi-level system of racial segregation do still structure regional inequalities, the evolution of urban spaces, and everyday behavior, but do not in themselves explain the spatial reconfigurations engendered by the country’s economic and political transformations. After thirty years of democracy, the majority of the population have good reason to be disappointed: Increases in inequalities and the stagnation of poor areas, driven by metropolization and globalization, have eclipsed attempts to remedy the injustices caused by colonial conquest and exacerbated by apartheid.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Ville et numérique : vers un renouveau de la ségrégation urbaine au Cap ?</p>
-<p class="pub-venue"><em>Métropolitiques</em>, 2022</p>
-<p class="pub-links"><a href="https://metropolitics.org/Ville-et-numerique-vers-un-renouveau-de-la-segregation-urbaine-au-Cap.html">Journal</a></p>
+<p class="pub-year">2023</p>
+<p class="pub-title"><a href="https://metropolitics.org/Digital-Technology-and-the-City-New-Forms-of-Urban-Segregation-in-Cape-Town.html">Digital Technology and the City: New Forms of Urban Segregation in Cape Town?</a></p>
+<p class="pub-venue"><em>Metropolitics</em></p>
+<details class="abstract"><summary>Abstract</summary>
+
+In the age of platform capitalism, how is digital technology reconfiguring real-estate markets and access to housing? In Cape Town, South Africa, credit scoring—a form of selection based on financial behavior—has become the norm in this regard, contributing to the reappearance of apartheid-era segregation.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Selecting Spaces, Classifying People: The Financialization of Housing in the South African City</p>
-<p class="pub-venue"><em>Housing Policy Debate</em>, 30(4), 640–660, 2020</p>
-<p class="pub-links"><a href="https://www.tandfonline.com/doi/full/10.1080/10511482.2019.1684335">Journal</a></p>
+<p class="pub-year">2023</p>
+<p class="pub-title"><a href="https://www.tandfonline.com/doi/full/10.1080/00130095.2023.2205584">Urban geographies of financial convergence: situating Indian financial centres across global production and financial networks</a></p>
+<p class="pub-venue">With Dariusz Wójcik & Michael Urban.<br><em>Economic Geography</em>, 99(5), 499–525</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Recent advancements in the global production networks (GPNs) literature seek to better emphasize the role of finance by identifying where and how global financial networks (GFNs) intersect with GPNs. Financial centers (FCs) operate as key sites for articulating financial convergence, understood as the merging of financial and nonfinancial sectors enacted by cross-sectoral investments. Yet, how such entanglement both feeds on and impacts intercity networks, affecting metropolitan hierarchies, remains largely overlooked. Using a novel data set of 12,147 intersectoral, cross-border and domestic merger and acquisition deals involving finance and insurance firms throughout the period of 2000–20, this article unpacks the sectoral dynamics that underpin the intersection of GFNs with GPNs at the city level in India, the fifth largest economy in the world. Our longitudinal and multiscalar analysis demonstrates how uneven patterns of financial convergence, structured around the rising entanglement between finance and information technology (IT), have reshaped intercity networks and affected the landscape of FCs in India. If Mumbai remains India’s financial capital, Bangalore and New Delhi gained power in domestic and international flows, well ahead of other Indian cities. The article emphasizes how the IT firms, as recipients of transnational investments, and central governments, through direct interventions and state-hybrid investors, operate as key drivers in articulating GFNs with GPNs through intercity networks, changing urban geographies of finance, raising methodological and conceptual questions for future research on financial geography.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Housing (In)Equity and the Spatial Dynamics of Homeownership in France: A Research Agenda</p>
-<p class="pub-venue">With Le Goix R., Casanova Enault L., Bonneval L., Le Corre T., Benites-Gambirazio E., Boulay G., Kutz W., Aveline-Dubach N. & Ysebaert R.<br> <em>Tijdschrift voor economische en sociale geografie</em>, 112(1), 62–80, 2020</p>
-<p class="pub-links"><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/tesg.12460">Journal</a></p>
+<p class="pub-year">2022</p>
+<p class="pub-title"><a href="https://metropolitics.org/Ville-et-numerique-vers-un-renouveau-de-la-segregation-urbaine-au-Cap.html">Ville et numérique : vers un renouveau de la ségrégation urbaine au Cap ?</a></p>
+<p class="pub-venue"><em>Métropolitiques</em></p>
+<details class="abstract"><summary>Abstract</summary>
+
+À l’heure du capitalisme de plateforme, comment le numérique reconfigure-t-il les marchés immobiliers et l’accès au logement ? En Afrique du Sud, au Cap, la pratique du credit scoring est devenue la règle. Fondée sur une sélection par les comportements financiers, elle contribue à renouveler la ségrégation héritée de l’apartheid.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Who sells to whom in the suburbs? Home price inflation and the dynamics of sellers and buyers in the metropolitan region of Paris, 1996–2012</p>
-<p class="pub-venue">With Le Goix R., Giraud T., Cura R. & Le Corre T.<br> <em>PLoS ONE</em>, 14(3), 2019</p>
-<p class="pub-links"><a href="https://doi.org/10.1371/journal.pone.0213169">Journal</a></p>
+<p class="pub-year">2021</p>
+<p class="pub-title"><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/tesg.12460">Housing (In)Equity and the Spatial Dynamics of Homeownership in France: A Research Agenda</a></p>
+<p class="pub-venue">With Le Goix R., Casanova Enault L., Bonneval L., Le Corre T., Benites-Gambirazio E., Boulay G., Kutz W., Aveline-Dubach N. & Ysebaert R.<br><em>Tijdschrift voor economische en sociale geografie</em>, 112(1), 62–80</p>
+<details class="abstract"><summary>Abstract</summary>
+
+This paper advances a research agenda on how asset-based welfare policies, residential market volatility, stratified accumulation and vulnerability impinge upon the geography of inequality in property markets. Since the mid-1990s, housing prices have increased faster than the income of buyers, becoming a driver of social polarisation and household vulnerability. Few studies have however explicitly linked socio-spatial inequality to asset capitalisation, instability and vulnerability in residential housing markets. We employ an empirically-grounded investigation of the factors driving and reinforcing these dynamics, what we conceptualise as a feedback loop mediating particular housing finance regimes. Drawing on three French cities (Paris, Lyon, and Avignon) our study develops a comparative framework to interpret the relational effects of price, equity and homeowner vulnerability on the production of inequality across different geographical scales. Our approach puts into conversation debates concerning housing markets, social inequality, and ordinary financialisation in the period since the Global Financial Crisis.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Showcasing the sovereignty of non-self-governing islands: New Caledonia</p>
-<p class="pub-venue">With Prinsen G. & Lafoy Y.<br> <em>Asia Pacific Viewpoint</em>, 58, 331–346, 2017</p>
-<p class="pub-links"><a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/apv.12151">Journal</a></p>
+<p class="pub-year">2020</p>
+<p class="pub-title"><a href="https://www.tandfonline.com/doi/full/10.1080/10511482.2019.1684335">Selecting Spaces, Classifying People: The Financialization of Housing in the South African City</a></p>
+<p class="pub-venue"><em>Housing Policy Debate</em>, 30(4), 640–660</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Focusing on Cape Town, this article investigates how financialization unfolds in the South African housing market. I use a mixed method that combines in-depth field research conducted among key market players with an analysis of georeferenced residential transactions. Connecting financial and urban geography, the article retraces the institutional and social anatomy of financialization. I demonstrate how financialization unfolds in metropolitan areas through the classification of people and the selection of spaces, by staying away from the urban poor, and instead incorporating the middle- and upper-income sections of society. In that regard, the article unpacks the urban and class structures of housing financialization in South Africa, which challenges narratives from the urban Global North. Two market segments drive financialization in South Africa: the rental market, which became a new financial frontier with the emergence of corporate landlords; and the owner-occupied market, with the rise of the mortgage industry and the limited implementation of securitization, underpinned by highly restrictive lending practices. In both segments, financial institutions and corporate landlords rely on credit scoring to classify and select tenants or mortgage beneficiaries; they target specific areas within the post-apartheid city to develop residential portfolios and allocate mortgages.
+
+</details>
 </div>
 
+<div class="pub">
+<p class="pub-year">2019</p>
+<p class="pub-title"><a href="https://doi.org/10.1371/journal.pone.0213169">Who sells to whom in the suburbs? Home price inflation and the dynamics of sellers and buyers in the metropolitan region of Paris, 1996–2012</a></p>
+<p class="pub-venue">With Le Goix R., Giraud T., Cura R. & Le Corre T.<br><em>PLoS ONE</em>, 14(3), e0213169</p>
+<details class="abstract"><summary>Abstract</summary>
 
+Price inflation has outbalanced the income of residents and buyers in major post-industrial city-regions, and real estate has become an important driver of these inequalities. In a context of a resilient inflation of home values during the last two decades in the greater Paris Region, it is critical to examine housing price dynamics to get a better understanding of socioeconomic segregation. This paper aims at presenting spatial analysis of the dynamics of segregation pertaining to inflation, analyzing price and sellers and buyers data. Using interpolation techniques and multivariate analysis, the paper presents a spatial analysis of property-level data from the Paris Chamber of Notaries (1996-2012) in a GIS (159,000 transactions in suburban areas, single family homes only). Multivariate analysis captures price change and local trajectories of occupational status, i.e. changes in balance between inward and outward flows of sellers and buyers. We adopt a method that fits the fragmented spatial patterns of suburbanization. To do so, we remove the spatial bias by means of a regular 1-km spatial grid, interpolating the variables within it, using a time-distance matrix. The main results are threefold. We document the spatial patterns of professionalization (a rise of executives, intermediate occupation and employees) to describe the main trends of inward mobility in property ownership in suburbs, offsetting the outward mobility of retired persons. Second, neighborhood trajectories are related to the diverging patterns of appreciation, between local contexts of accumulation with a growth of residential prices, and suburbs with declining trends. The maturity of suburbanization yields a diversified structure of segregation between the social groups, that does not simply oppose executives vs. blue collar suburbs. A follow-up research agenda is finally outlined.
+
+</details>
+</div>
+
+<div class="pub">
+<p class="pub-year">2017</p>
+<p class="pub-title"><a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/apv.12151">Showcasing the sovereignty of non-self-governing islands: New Caledonia</a></p>
+<p class="pub-venue">With Prinsen G. & Lafoy Y.<br><em>Asia Pacific Viewpoint</em>, 58(3), 331–346</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Since 1983, no non-self-governing island connected to a (neo-) colonial European or American metropole has acquired full Westphalian sovereignty and these islands continue to operate within constitutional frameworks that connect them to these metropoles. Large majorities in referendums on several of these islands have rejected full sovereignty. This paper opens with a review of the essential elements of the concept of sovereignty in a historical and global context, before studying how sovereignty is unfolding in new forms in non-self-governing islands in the Pacific and the Caribbean. As a case study, an analysis is presented of how pro-France (loyaliste) and pro-independence (indépendantiste) parties in New Caledonia are negotiating sovereignty with France. Evidence is given of how these New Caledonian parties are creatively using classic Westphalian signifiers of sovereignty normally reserved for sovereign states such as flags, diplomatic representations and international treaties, while still negotiating New Caledonia's sovereignty with France. This suggests that in contrast to Westphalian sovereignty, a unique ‘Islandian’ concept of sovereignty is emerging. Islands that are not sovereign in a Westphalian sense can creatively disassemble and reassemble signifiers of Westphalian sovereignty to strengthen their continuous negotiations with their metropoles and their neighbours.
+
+</details>
+</div>
 
 ## Forum & commentary
 
-
 <div class="pub">
-<p class="pub-title">Centering AI Within the Political Economy of Housing</p>
-<p class="pub-venue"><em>Housing, Theory and Society</em>, 2026.</p>
-<p class="pub-links"><a href="https://doi.org/10.1080/14036096.2026.2748417">Journal</a></p>
-</div>
+<p class="pub-year">2026</p>
+<p class="pub-title"><a href="https://doi.org/10.1080/14036096.2026.2748417">Centering AI Within the Political Economy of Housing</a></p>
+<p class="pub-venue"><em>Housing, Theory and Society</em></p>
+<details class="abstract"><summary>Abstract</summary>
 
+My commentary seeks to re-embed automated mortgage futures and the prospects of AI envisioned by Roger Burrows and his colleagues within the 21st century political economy of housing. First, I suggest treating property markets as historical and ongoing sites of multisided datafication and acute social classification, in order to situate how granular data and algorithms reshape market structures and housing politics, and how algorithmic systems transform the construction of mortgages and risk, along with the creation and destruction of housing wealth. Second, I argue that fairness and privacy, while important for regulation, become an analytical trap in pursuing fairer housing futures once data externalities and organizational dynamics are taken into account. Finally, I discuss why, in the era of big geodata, shifting insurance interests, and heightened climate risks, foregrounding a spatial approach is necessary to enrich our understanding of mortgage futures and the inequalities they renew and lock in.
 
-<div class="pub">
-<p class="pub-title">Atlas of Finance: Mapping the Global Story of Money</p>
-<p class="pub-venue"> With Shaina Potts, Rachel Franklin, Jamie Peck, Anthony Robinson, Matthew W Wilson, Matthew Zook, Dariusz Wójcik & James Cheshire. <br><em>The AAG Review of Books</em>, 2026.</p>
-<p class="pub-links"><a href="https://doi.org/10.1080/2325548X.2025.2539496">Journal</a></p>
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">From the subprime to the premium, from California to fascism?</p>
-<p class="pub-venue">Invited commentary on Fourcade & Healy, <em>The Ordinal Society</em>.<br><em>Journal of Cultural Economy</em>, 2026.</p>
-<p class="pub-links"><a href="https://www.tandfonline.com/doi/full/10.1080/17530350.2025.2523771">Journal</a></p>
+<p class="pub-year">2026</p>
+<p class="pub-title"><a href="https://www.tandfonline.com/doi/full/10.1080/17530350.2025.2523771">From the subprime to the premium, from California to fascism?</a></p>
+<p class="pub-venue">Invited commentary on Fourcade & Healy, <em>The Ordinal Society</em>.<br><em>Journal of Cultural Economy</em>, 19(1), 159–166</p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Maps, Apps and Race: The Market as a Theoretical Machine</p>
-<p class="pub-venue"><em>Tijdschrift voor economische en sociale geografie</em>, 115(3), 346–352, 2024</p>
-<p class="pub-links"><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/tesg.12631">Journal</a></p>
+<p class="pub-year">2025</p>
+<p class="pub-title"><a href="https://doi.org/10.1080/2325548X.2025.2539496">Atlas of Finance: Mapping the Global Story of Money</a></p>
+<p class="pub-venue">With Shaina Potts, Rachel Franklin, Jamie Peck, Anthony Robinson, Matthew W Wilson, Matthew Zook, Dariusz Wójcik & James Cheshire.<br><em>The AAG Review of Books</em>, 13(4), 58–70</p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Apartheid by Algorithm</p>
-<p class="pub-venue"><em>Logic Magazine</em>, 2022</p>
-<p class="pub-links"><a href="https://logicmag.io/home/apartheid-by-algorithm/">Journal</a></p>
+<p class="pub-year">2024</p>
+<p class="pub-title"><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/tesg.12631">Maps, Apps and Race: The Market as a Theoretical Machine</a></p>
+<p class="pub-venue"><em>Tijdschrift voor economische en sociale geografie</em>, 115(3), 346–352</p>
+<details class="abstract"><summary>Abstract</summary>
+
+My commentary situates Desiree Fields' lecture within a long-standing movement that, paying attention to real estate data and techniques of property, turned the housing market into a theoretical machine. I understand her intervention as a fourth and pivotal conceptual moment in the study of housing markets and inequalities for the discipline of geography, for it brings racial capitalism and settler colonialism as theoretical starting points to analyse the political economy of housing in the era of digital property technologies. As such, her lecture opens up a welcome, ambitious, yet also uncertain terrain to advance global urban theory under platform capitalism and stimulate relational approaches in housing studies. Discussing the regularities through which race, technology and property shape housing and wealth inequalities across variegated sites of market-making provides a conceptual horizontality that acknowledges the United States as a testing ground, rather than a ground truth, for the production of geographical knowledge.
+
+</details>
 </div>
 
+<div class="pub">
+<p class="pub-year">2022</p>
+<p class="pub-title"><a href="https://logicmag.io/home/apartheid-by-algorithm/">Apartheid by Algorithm</a></p>
+<p class="pub-venue"><em>Logic Magazine</em></p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
+</div>
 
 ## Book
 
-
 <div class="pub">
+<p class="pub-year">2024</p>
 <p class="pub-title"><a href="https://jmigozzi.github.io/aof.html">Atlas of Finance</a></p>
-<p class="pub-venue">With Wójcik D., Iliopoulos P., Ioannou S., Keenan L., Monteath T., Pažitka V., Torrance M., Urban M., Cheshire J. & Uberti O.<br> Yale University Press, 2024</p>
+<p class="pub-venue">With Wójcik D., Iliopoulos P., Ioannou S., Keenan L., Monteath T., Pažitka V., Torrance M., Urban M., Cheshire J. & Uberti O.<br>Yale University Press</p>
 <p class="pub-links"><a href="https://atlasoffinance.com/">Website of the book</a></p>
 <ul class="pub-awards">
   <li>Best Book of the Year in Economics and Best Single Volume, Association of American Publishers, 2025</li>
@@ -148,65 +245,101 @@ toc-depth: 2
 ## Book chapters
 
 <div class="pub">
-<p class="pub-title">From Location to Attention: recoding housing markets for digital capitalism</p>
+<p class="pub-year"></p>
+<p class="pub-title"><a href="https://doi.org/10.51952/9781447379362.ch008">From Location to Attention: recoding housing markets for digital capitalism</a></p>
 <p class="pub-venue">In Hynes D., Kitchin R. & Mutter S. (eds.), <em>The Data Politics of Housing, Property and Planning</em>, Bristol University Press.</p>
-<p class="pub-links"><a href="https://doi.org/10.51952/9781447379362.ch008">Chapter</a></p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Placing race in planetary financialization</p>
-<p class="pub-venue">In Halbert, Shimbo & Socoloff . (eds.), <em>Financialization and Space</em>, Edward Elgar Publishing.</p>
-<p class="pub-links"><a href="https://doi.org/10.4337/9781035328635.00019">Chapter</a></p>
-</div>
+<p class="pub-year"></p>
+<p class="pub-title"><a href="https://doi.org/10.4337/9781035328635.00019">Placing race in planetary financialization</a></p>
+<p class="pub-venue">In Halbert, Shimbo & Socoloff (eds.), <em>Financialization and Space</em>, Edward Elgar Publishing.</p>
+<details class="abstract"><summary>Abstract</summary>
 
 
-
-<div class="pub">
-<p class="pub-title">Follow the data: computing the algorithmic periphery with credit scores and property values</p>
-<p class="pub-venue">In Datta A. & Hoefsloot F. (eds.), <em>Informational Peripheries: Rethinking the urban in a digital age</em>, UCL Press, 2025.</p>
-<p class="pub-links"><a href="https://www.jstor.org/stable/jj.24573624.14">Chapter</a></p>
+</details>
 </div>
 
 <div class="pub">
+<p class="pub-year">2025</p>
+<p class="pub-title"><a href="https://www.jstor.org/stable/jj.24573624.14">Follow the data: computing the algorithmic periphery with credit scores and property values</a></p>
+<p class="pub-venue">In Datta A. & Hoefsloot F. (eds.), <em>Informational Peripheries: Rethinking the urban in a digital age</em>, UCL Press</p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
+</div>
+
+<div class="pub">
+<p class="pub-year">2024</p>
 <p class="pub-title">Le township</p>
-<p class="pub-venue">In Bussi M., Drozdz M. & Argounès F. (eds.), <em>Nos Lieux communs</em>, Editions Fayard, 2024</p>
+<p class="pub-venue">In Bussi M., Drozdz M. & Argounès F. (eds.), <em>Nos Lieux communs</em>, Editions Fayard</p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
 </div>
 
 <div class="pub">
+<p class="pub-year">2024</p>
 <p class="pub-title">Le stade</p>
-<p class="pub-venue">In Bussi M., Drozdz M. & Argounès F. (eds.), <em>Nos Lieux communs</em>, Editions Fayard, 2024</p>
-</div>
+<p class="pub-venue">In Bussi M., Drozdz M. & Argounès F. (eds.), <em>Nos Lieux communs</em>, Editions Fayard</p>
+<details class="abstract"><summary>Abstract</summary>
 
 
-<div class="pub">
-<p class="pub-title">L'investissement immobilier à l'heure du numérique : création d'un marché locatif et renouvellement des inégalités urbaines au Cap</p>
-<p class="pub-venue">In Drozdz M. & Souami T. (eds.), <em>Financement de l'aménagement urbain</em>, Éditions du Moniteur, 2022</p>
-<p class="pub-links"><a href="https://droit.cairn.info/financement-amenagement-urbain--9782281135428-page-159?lang=fr">Chapter</a></p>
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Urban national parks and housing markets in emerging cities: places of exclusiveness, places of opportunities</p>
-<p class="pub-venue">With Shaban A. & Soares Gonçalves R.<br> In Landy F. (ed.), <em>Whose Naturbanity? Urban National Parks in emerging cities</em>, Springer, 2018</p>
-<p class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-981-10-8462-1_6">Chapter</a></p>
+<p class="pub-year">2022</p>
+<p class="pub-title"><a href="https://droit.cairn.info/financement-amenagement-urbain--9782281135428-page-159?lang=fr">L'investissement immobilier à l'heure du numérique : création d'un marché locatif et renouvellement des inégalités urbaines au Cap</a></p>
+<p class="pub-venue">In Drozdz M. & Souami T. (eds.), <em>Financement de l'aménagement urbain</em>, Éditions du Moniteur</p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
 </div>
 
 <div class="pub">
+<p class="pub-year">2018</p>
+<p class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-981-10-8462-1_6">Urban national parks and housing markets in emerging cities: places of exclusiveness, places of opportunities</a></p>
+<p class="pub-venue">With Shaban A. & Soares Gonçalves R.<br>In Landy F. (ed.), <em>Whose Naturbanity? Urban National Parks in emerging cities</em>, Springer</p>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
+</div>
+
+<div class="pub">
+<p class="pub-year">2012</p>
 <p class="pub-title">Le quartier Tuband</p>
-<p class="pub-venue">In Bonvallot J., Gay J.-C. & Habert E. (eds.), <em>Atlas de la Nouvelle-Calédonie</em>, IRD-Congrès de la Nouvelle-Calédonie, 2012</p>
-</div>
+<p class="pub-venue">In Bonvallot J., Gay J.-C. & Habert E. (eds.), <em>Atlas de la Nouvelle-Calédonie</em>, IRD-Congrès de la Nouvelle-Calédonie</p>
+<details class="abstract"><summary>Abstract</summary>
 
+
+</details>
+</div>
 
 ## PhD Dissertation
 
 <div class="pub">
+<p class="pub-year">2020</p>
 <p class="pub-title">A city to sell. Digitalization and financialization of the housing market in Cape Town: stratification and segregation in the emerging global city</p>
-<p class="pub-venue">PhD in Geography, <em>summa cum laude</em>, University Grenoble Alpes, 2020</p>
+<p class="pub-venue">PhD in Geography, <em>summa cum laude</em>, University Grenoble Alpes</p>
 <p class="pub-links"><a href="https://www.theses.fr/en/2020GRALH007">Full text</a></p>
 <ul class="pub-awards">
   <li>National Doctoral Prize in Urban Studies, PUCA (2021)</li>
   <li>Best Dissertation in Geography, French National Committee of Geography (2021)</li>
   <li>Special Mention of the Jury, PSL Humanities & Social Sciences Dissertation Prize (2021)</li>
 </ul>
+<details class="abstract"><summary>Abstract</summary>
+
+
+</details>
 </div>
 
 ## Early work
@@ -214,22 +347,34 @@ toc-depth: 2
 Peer-reviewed papers from my MA thesis.
 
 <div class="pub">
-<p class="pub-title">L'école des Springboks : le rugby scolaire au Cap entre ségrégation et déségrégation</p>
-<p class="pub-venue"><em>M@ppemonde</em>, 2012</p>
-<p class="pub-links"><a href="#">Journal</a></p>
+<p class="pub-year">2012</p>
+<p class="pub-title"><a href="https://mappemonde-archive.mgm.fr/num36/articles/art12404.html">L'école des Springboks : le rugby scolaire au Cap entre ségrégation et déségrégation</a></p>
+<p class="pub-venue"><em>M@ppemonde</em>, 108</p>
+<details class="abstract"><summary>Abstract</summary>
+
+La géographie du sport offre de précieux axes de lecture de l'espace urbain sud-africain. Au Cap, la pratique du rugby scolaire, fortement liée à l'histoire politique de la ville et du pays, témoigne des fractures, des inégalités et des évolutions de la société sud-africaine. À la fois facteur de maintien et de renouvellement de la ségrégation raciale et sociale et vecteur de nouvelles pratiques citadines et d'interactions sociales, le rugby scolaire, par ses spatialités, sa structure, ses acteurs et leurs réseaux, révèle l'existence de territoires sportifs qui sont au cœur des dynamiques de ségrégation et de déségrégation de la métropole post-apartheid.
+
+</details>
 </div>
 
 <div class="pub">
-<p class="pub-title">Le rugby en Afrique du Sud face au défi de transformation : jeu de pouvoir, outil de développement et force symbolique</p>
-<p class="pub-venue"><em>Les Cahiers d'Outre-Mer</em>, 250, 253–274, 2010</p>
-<p class="pub-links"><a href="#">Journal</a></p>
+<p class="pub-year">2010</p>
+<p class="pub-title"><a href="https://shs.cairn.info/revue-les-cahiers-d-outre-mer-2010-2-page-253?lang=fr">Le rugby en Afrique du Sud face au défi de transformation : jeu de pouvoir, outil de développement et force symbolique</a></p>
+<p class="pub-venue"><em>Les Cahiers d'Outre-Mer</em>, 250, 253–274</p>
+<details class="abstract"><summary>Abstract</summary>
+
+Rugby appears to be a valuable topic allowing reading and analyzing the South African notions of space and society. Its deep cultural impact and the attachment — almost religious — that a section of the population of the country has for this sport establish it as a true symbol fraught with the social stakes of the South African nation. As a highly political topic and a particularly interesting focus for the press, rugby is discussed by elected representatives and gives rise to deep controversies over points such as skin-colour or inequalities, which are major issues for the future of the country. After 150 years of political appropriation, it has been pushed to the rank of most valuable sport for the White Afrikaner community and raises the tricky issue of identity in the context of a rainbow nation that hesitates between acknowledging the Black and coloured cultures and searching for an identification of all communities to the South African nation through sport. Rugby, that played a part in the division among the South African people, is now a particularly important element that brings to light the stakes of transformation and development that trouble the country. Indeed, discrimination, economic and social inequalities and strong oppositions that have their roots in the past and the apartheid can be found today in rugby. Sport, and firstly rugby because of the symbolism that surrounds it, can be seen as a key-sector for development and recovery policies that not only have to remedy inequality through support and practice, especially in historically disadvantaged communities, but also have to transform the picture of rugby in order to turn it into the sport of all South Africans.
+
+</details>
 </div>
 
-
 <div class="pub">
+<p class="pub-year">2012</p>
 <p class="pub-title">Spatial Justice in Postcolonial Noumea: The Tuband project</p>
-<p class="pub-venue">MA Thesis, École Normale Supérieure de Lyon, 2012<br></p>
-<p class="pub-links"><a href="https://drive.google.com/file/d/1LwY_xNEt5eXi0etEcvWDtzOrKxNVY9is/view?usp=sharing">PDF</a></p>
-</div>
+<p class="pub-venue">MA Thesis, École Normale Supérieure de Lyon</p>
+<p class="pub-links"><a href="static/files/MIGOZZI_Memoire_SpatialJusticePostcolonialNoumea.pdf">PDF</a></p>
+<details class="abstract"><summary>Abstract</summary>
 
+
+</details>
 </div>

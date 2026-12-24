@@ -1,31 +1,31 @@
 ---
-title: ""
+title: "À propos"
 page-layout: full
-format:
-  html:
-    css: language-toggle.css
+body-classes: hide-title
+lang: fr
+toc: false
 ---
 
 <div class="about-content">
 
 <div class="language-toggle">
-  <a href="about.html" class="language-btn">ENGLISH</a>
-  <a href="about_fr.html" class="language-btn language-btn-active">FRENCH</a>
+  <a href="about.html" lang="en">English</a>
+  <a href="about_fr.html" aria-current="page" lang="fr">Français</a>
 </div>
 
 
-### Recherche
+## Recherche
 
-A la croisée de la géographie, de la sociologie économique et des études urbaines, mes recherches portent sur le capitalisme numérique, le logement, la finance, et les villes.<br>Je mobilise des méthodes mixtes, associant l'enquête ethnographique à l'analyse spatiale et aux sciences sociales computationnelles.
+À la croisée de la géographie, de la sociologie économique et des études urbaines, mes recherches portent sur la manière dont le capitalisme numérique transforme la propriété, la finance et les inégalités. Pour étudier le fonctionnement des marchés immobiliers et financiers et la façon dont ils façonnent les sociétés et les villes à l'ère numérique, j'associe l'enquête ethnographique aux méthodes computationnelles.
 
-Mon premier axe de recherche porte sur la transformation numérique et la financiarisation des marchés immobiliers, et leurs consvquences sur la stratification sociale et la ségrégation urbaine. L’Afrique du Sud et la ville du Cap, où je mène des recherches approfondies depuis 2015, constituent mon principal terrain d'enquête, avec l'industrie mondiale de la PropTech comme cadre comparatif plus large.
+Mon premier axe de recherche porte sur la transformation numérique et la financiarisation des marchés immobiliers, et leurs conséquences sur la stratification sociale et la ségrégation urbaine. L’Afrique du Sud et la ville du Cap, où je mène des recherches approfondies depuis 2015, constituent mon principal terrain d'enquête, avec l'industrie mondiale de la PropTech comme cadre comparatif plus large.
 
 Mon second axe de recherche porte sur la géographie et la sociologie de la finance. Ces travaux couvrent la FinTech, les centres financiers, l'industrie capital-risque et le cas des investisseurs particuliers. Je suis co-auteur de l'[Atlas de la Finance](https://atlasoffinance.com/), publié aux Presses Universitaires de Yale et traduit en français aux [Éditions du Seuil](https://www.seuil.com/ouvrage/atlas-de-la-finance-paul-lepic/9782021598308). 
 
  
-### Parcours
+## Parcours
 
-Je suis ancien élève de l'École Normale Supérieure de Lyon et agrégé de géographie. J'ai réalisé mon doctorat à l'Université Grenoble Alpes et à l'UMR Géographie-cités (Paris). Ma thèse a reçu deux prix nationaux : le [Grand Prix de Thése sur la ville ](https://www.urbanisme-puca.gouv.fr/prix-de-these-sur-la-ville-2021-a2141.html?lang=en) et le [Prix de Thèse](https://www.cnfg.fr/vie-du-comite/prix-dethese-du-cnfg/) du Comité National Français de Géographie.
+Je suis ancien élève de l'École Normale Supérieure de Lyon et agrégé de géographie. J'ai réalisé mon doctorat à l'Université Grenoble Alpes et à l'UMR Géographie-cités (Paris). Ma thèse a reçu deux prix nationaux : le [Grand Prix de Thèse sur la ville](https://www.urbanisme-puca.gouv.fr/prix-de-these-sur-la-ville-2021-a2141.html?lang=en) et le [Prix de Thèse](https://www.cnfg.fr/vie-du-comite/prix-de-these-du-cnfg/) du Comité National Français de Géographie.
 
 A l'Université d'Oxford, j'ai été lauréat de la Postdoctoral Research Fellowship décernée par la [Urban Studies Foundation](https://www.urbanstudiesfoundation.org/) (2022-2026), et postdoctorant en Finance et Géographie sur le projet ERC  [Cities in Global Financial Networks](https://cordis.europa.eu/project/id/681337) (2021-2022). Auparavant, j'ai occupé les fonctions d'Agrégé-Préparateur et d'ATER au Département de Géographie de l'École Normale Supérieure (2017-2021).
 

@@ -1,0 +1,50 @@
+---
+title: "The Geography of the French Rugby Team"
+subtitle: "Les Bleus, a worldwide team"
+page-layout: full
+toc: false
+image: ../2009-09-13-xvdefrance/preview.jpg
+css: [lib/leaflet.css, rugby.css]
+---
+
+Where do the players of the French national rugby team come from?
+
+This map shows the players who represented France according to their place of birth and the date of their first cap, from 1906 to 2026. Of these 1215 internationals, 1058 could be mapped using data from [Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_s%C3%A9lectionn%C3%A9s_en_%C3%A9quipe_de_France_de_rugby_%C3%A0_XV).
+
+```{=html}
+<div class="map-controls">
+  <label>First cap from <output id="from-out">1906</output><input type="range" id="from" min="1906" max="2026" value="1906"></label>
+  <label>to <output id="to-out">2026</output><input type="range" id="to" min="1906" max="2026" value="2026"></label>
+  <div class="map-buttons"><button type="button" id="world">World</button><button type="button" id="metropolitan">Metropolitan France</button></div>
+</div>
+<p class="map-summary" id="summary" aria-live="polite"></p>
+<div id="map" role="region" aria-label="Map of players' places of birth"></div>
+<p class="map-note">Circle size is proportional to the number of players. Click a circle to see their names.</p>
+<p class="map-note touch">Use two fingers to move and zoom the map.</p>
+
+<div class="bar-grid three">
+  <section><h2>Country of birth (outside France)</h2><div id="countries"></div></section>
+  <section><h2>Département or country of birth</h2><div id="regions"></div></section>
+  <section><h2>Town or city of birth</h2><div id="cities"></div></section>
+</div>
+```
+
+## Key trends
+
+- an international recruitment from the very beginnings of the French national team (Russia, England, Argentina, etc.);
+- the historical weight of the South-West (Pyrénées-Atlantiques, Haute-Garonne, etc.), but also of Paris, the 2nd largest provider of players after Toulouse;
+- the legacies of the French colonial empire, with players born in Africa (Algeria, Cameroon, Ivory Coast, etc.) and Oceania (New Caledonia, Wallis and Futuna);
+- the major role of small towns and villages until the 1990s;
+- a pronounced process of urbanization, with more and more players born in large cities over the last 20 years;
+- the professionalization of rugby, which brought in players from South Africa (2nd most represented country) and New Zealand.
+
+Data updated in December 2026, with caps up to 29 November 2026: [download the data (CSV)](data/french-players.csv). The original code is available in this [repository](https://github.com/jmigozzi/xvdefrance). See also the [note](../2009-09-13-xvdefrance/index.html) and the map of the [2023 Rugby World Cup](rugby-world-cup-2023.html).
+
+```{=html}
+<script src="lib/leaflet.js"></script>
+<script src="data/countries.js"></script>
+<script src="data/departements.js"></script>
+<script src="data/french-players.js"></script>
+<script src="rugby.js"></script>
+<script>frenchRugby();</script>
+```

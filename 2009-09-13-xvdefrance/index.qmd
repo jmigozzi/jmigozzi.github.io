@@ -1,9 +1,10 @@
 ---
-title: "117 years of French rugby on a map"
+title: "120 years of French rugby on a map"
 description: "Les Bleus, a worldwide team"
 author:
   - name: Julien Migozzi
 date: "09-13-2023"
+date-modified: "12-24-2026"
 categories: [Rugby] # self-defined categories
 image: preview.jpg
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
@@ -11,11 +12,13 @@ draft: false # setting this to `true` will prevent your post from appearing on y
 
 The 2023 Rugby World Cup was an opportunity to combine two passions of mine: geography and rugby - with a bit of a computational twist.
 
-Sourcing data from [Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_s%C3%A9lectionn%C3%A9s_en_%C3%A9quipe_de_France_de_rugby_%C3%A0_XV), I collected the list of the 1165 players that represented France at the international level since 1906, then looped through each page to collect, when available, their respective place and date of birth.
+Sourcing data from [Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_s%C3%A9lectionn%C3%A9s_en_%C3%A9quipe_de_France_de_rugby_%C3%A0_XV), I collected the list of the 1215 players that represented France at the international level between 1906 and November 2026, then looped through each page to collect, when available, their respective place and date of birth.
 
-A bit of geocoding and some attempts at mastering ObservableHQ led to this simple [interactive website](https://jmigozzi.github.io/xvdefrance/) (in French, but thinking about a translation soon...).
+A bit of geocoding and some attempts at mastering ObservableHQ led to this simple [interactive website](../maps/french-rugby.qmd).
 
-Using the time slider, you can explore the global circulations and local patterns that preside over the making of the French national rugby team over the last 117 years. 
+Using the time slider, you can explore the global circulations and local patterns that preside over the making of the French national rugby team over the last 120 years. 
+
+*Update, December 2026: the map now includes the 50 players first capped since the original version of this note, and corrects the birthplace of 41 players. In total, 1058 of the 1215 players could be mapped.*
 
 Several key trends emerge:
 
@@ -28,5 +31,5 @@ Several key trends emerge:
 
 This is just a little exploration, but if time allows, I will try and improve this analysis - and replicate the process for other teams.
 
-The script and the data can be accessed in this [repository](https://github.com/jmigozzi/xvdefrance).
+The updated data can be downloaded [here](../maps/data/french-players.csv). The original script and data can be accessed in this [repository](https://github.com/jmigozzi/xvdefrance).
 

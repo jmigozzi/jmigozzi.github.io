@@ -1,0 +1,1 @@
+window.SQUADS={"Argentina":35,"Australia":33,"Chile":34,"England":35,"Fiji":34,"France":34,"Georgia":33,"Ireland":33,"Italy":33,"Japan":36,"Namibia":34,"New Zealand":34,"Portugal":33,"Romania":36,"Samoa":33,"South Africa":33,"Tonga":33,"Uruguay":33,"Wales":33};

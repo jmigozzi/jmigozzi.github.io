@@ -10,7 +10,7 @@
 <meta name="dcterms.date" content="2023-09-13">
 <meta name="description" content="Julien Migozzi’s personal website.">
 
-<title>117 years of French rugby on a map – Julien Migozzi</title>
+<title>120 years of French rugby on a map – Julien Migozzi</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -39,7 +39,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8c2580337744331959782aa2ed00a5fe.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-047500e585cfe37778ffe3546484bed6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -69,11 +69,13 @@ gtag('js', new Date());
   });
 gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
 </script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 
-
-<link rel="stylesheet" href="../custom.css">
+<link rel="stylesheet" href="../academic.css">
+<meta property="og:title" content="120 years of French rugby on a map – Julien Migozzi">
+<meta property="og:description" content="Les Bleus, a worldwide team">
+<meta property="og:image" content="https://jmigozzi.github.io/2009-09-13-xvdefrance/preview.jpg">
+<meta property="og:site_name" content="Julien Migozzi">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -85,17 +87,14 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
     </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Julien Migozzi</span>
+    </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../"> 
-<span class="menu-text">Julien Migozzi, PhD</span></a>
-  </li>  
-</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../index.html"> 
@@ -142,7 +141,7 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">117 years of French rugby on a map</h1>
+<h1 class="title">120 years of French rugby on a map</h1>
   <div class="quarto-categories">
     <div class="quarto-category">Rugby</div>
   </div>
@@ -171,6 +170,12 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
     </div>
   </div>
   
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">December 24, 2026</p>
+    </div>
+  </div>
     
   </div>
   
@@ -180,9 +185,10 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
 
 
 <p>The 2023 Rugby World Cup was an opportunity to combine two passions of mine: geography and rugby - with a bit of a computational twist.</p>
-<p>Sourcing data from <a href="https://fr.wikipedia.org/wiki/Liste_des_s%C3%A9lectionn%C3%A9s_en_%C3%A9quipe_de_France_de_rugby_%C3%A0_XV">Wikipedia</a>, I collected the list of the 1165 players that represented France at the international level since 1906, then looped through each page to collect, when available, their respective place and date of birth.</p>
-<p>A bit of geocoding and some attempts at mastering ObservableHQ led to this simple <a href="https://jmigozzi.github.io/xvdefrance/">interactive website</a> (in French, but thinking about a translation soon…).</p>
-<p>Using the time slider, you can explore the global circulations and local patterns that preside over the making of the French national rugby team over the last 117 years.</p>
+<p>Sourcing data from <a href="https://fr.wikipedia.org/wiki/Liste_des_s%C3%A9lectionn%C3%A9s_en_%C3%A9quipe_de_France_de_rugby_%C3%A0_XV">Wikipedia</a>, I collected the list of the 1215 players that represented France at the international level between 1906 and November 2026, then looped through each page to collect, when available, their respective place and date of birth.</p>
+<p>A bit of geocoding and some attempts at mastering ObservableHQ led to this simple <a href="../maps/french-rugby.html">interactive website</a>.</p>
+<p>Using the time slider, you can explore the global circulations and local patterns that preside over the making of the French national rugby team over the last 120 years.</p>
+<p><em>Update, December 2026: the map now includes the 50 players first capped since the original version of this note, and corrects the birthplace of 41 players. In total, 1058 of the 1215 players could be mapped.</em></p>
 <p>Several key trends emerge:</p>
 <ul>
 <li>an international recruitment from the very beginnings of the French national team (Russia, England, Argentina, <em>etc.</em>) ;</li>
@@ -193,7 +199,7 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
 <li>the transformation of rugby into a professional, globalized industry, with foreign players coming from South Africa (2nd most represented country), New Zealand or Fiji, to have a professional career in the French domestic league, prior to becoming eligible and selected for the French national team.</li>
 </ul>
 <p>This is just a little exploration, but if time allows, I will try and improve this analysis - and replicate the process for other teams.</p>
-<p>The script and the data can be accessed in this <a href="https://github.com/jmigozzi/xvdefrance">repository</a>.</p>
+<p>The updated data can be downloaded <a href="../maps/data/french-players.csv">here</a>. The original script and data can be accessed in this <a href="https://github.com/jmigozzi/xvdefrance">repository</a>.</p>
 
 
 
@@ -271,7 +277,7 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jmigozzi\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -605,7 +611,7 @@ gtag('config', 'G-DM8RWDZ57L', { 'anonymize_ip': true});
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Made with <a href="https://quarto.org">quarto</a> - © Julien Migozzi</p>
+<p>Made with <a href="https://quarto.org">Quarto</a> · © Julien Migozzi</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

@@ -1,6 +1,7 @@
 ---
-title: ""
+title: "Atlas of Finance"
 page-layout: full
+body-classes: hide-title
 toc: false
 ---
 
@@ -20,7 +21,7 @@ The Atlas was published at Yale University Press in 2024 and translated into 22 
 Our team was led by Professor Dariusz Wójcik (NUS), and included Takis Iliopoulos, Stefanos Ioannou, Liam Keenan, Timothy Monteath, Vladimir Pažitka, Morag Torrance and Michael Urban, in collaboration with [Oliver Uberti](https://www.oliveruberti.com/) and Professor [James Cheshire](https://jcheshire.com/) (UCL).
 
 
-### Awards
+## Awards
 
 - Best Book of the Year in Economics, Professional and Scholarly Excellence (PROSE) Awards, Association of American Publishers, 2025
 - Best Single Volume, Professional and Scholarly Excellence (PROSE) Awards, Association of American Publishers, 2025
@@ -33,7 +34,7 @@ Our team was led by Professor Dariusz Wójcik (NUS), and included Takis Iliopoul
 - Notable Contribution Award by the Geographical Association
 
 
-### Reviews
+## Reviews
 
 > *This volume gives readers a real, intrinsic view of how, where, and when financial markets do their work. It follows the history of money from cuneiform tablets to Bitcoins, showing how the essence of finance is in the networks that it both creates and destroys; and each page bursts with stunning and illuminating illustrations. Everyone from students to seasoned professionals to armchair experts will learn something from this unique and fun book.*
 >

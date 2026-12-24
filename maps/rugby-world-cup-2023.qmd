@@ -1,0 +1,72 @@
+---
+title: "Mapping the 2023 Rugby World Cup"
+subtitle: "Rugby, a global game?"
+page-layout: full
+toc: false
+image: ../2009-09-15-worldcupsquads/preview.png
+css: [lib/leaflet.css, rugby.css]
+---
+
+This interactive map shows the place of birth of each player participating in the 2023 Rugby World Cup.\* Select a team to focus on its squad, with a few stats and the list of players.
+
+While 20 teams participate in the competition, players come from 33 countries, many international players represent a country different than their place of birth. This globalization of rugby reflects two main processes: the expansion of rugby through colonial networks over the 19th century, and the recent professionalization of the sport which created a global market for players since the late 1990s.
+
+Enjoy the exploration - and Allez les Bleus\*\* !
+
+```{=html}
+<div class="map-controls"><label>Select a team<select id="team"></select></label></div>
+<p class="map-summary" id="summary" aria-live="polite"></p>
+<div id="map" role="region" aria-label="Map of players' places of birth"></div>
+<p class="map-note"><span class="key-label"><span class="key" style="background:#2166ac"></span>Born in the country they represent</span> <span class="key-label"><span class="key" style="background:#d95f0e"></span>Born elsewhere</span></p>
+<p class="map-note">Circle size is proportional to the number of players. Click a circle to see their names.</p>
+<p class="map-note touch">Use two fingers to move and zoom the map.</p>
+```
+
+## Composition of the squad
+
+Number of players by country of birth.
+
+```{=html}
+<div id="squad"></div>
+```
+
+## List of players
+
+The table displays only players for which the place of birth was available on Wikipedia.
+
+```{=html}
+<div class="player-table" id="players" tabindex="0" role="region" aria-label="List of players"></div>
+<button type="button" class="more-button" id="players-more"></button>
+```
+
+## Some general stats of the World Cup
+
+These numbers should be taken with caution due to missing data, especially for a few teams (see below).
+
+```{=html}
+<div class="bar-grid two">
+  <section><h3>Foreign-born players per team</h3><div id="foreign"></div></section>
+  <section><h3>Share of each squad that was geolocated</h3><div id="complete"></div></section>
+</div>
+```
+
+## Quality of information
+
+\*The data was sourced from Wikipedia and is sometimes incomplete.
+
+When available, the place of birth was extracted from [this page](https://en.wikipedia.org/wiki/2023_Rugby_World_Cup_squads), then geocoded with OpenStreetMap. 591 players have been geocoded for a total of 675 players.
+
+Data is incomplete for a few countries, especially for Chile and Portugal: sometimes there is no Wikipedia page for the player, or the place of birth is not mentioned.
+
+\*\*Sadly, it did not go as I hoped for. But congratulations to South Africa.
+
+The code and the data are available in this [repository](https://github.com/jmigozzi/rwcsquads2023). See also the [note](../2009-09-15-worldcupsquads/index.html) and the map of the [French team](french-rugby.html).
+
+```{=html}
+<script src="lib/leaflet.js"></script>
+<script src="data/countries.js"></script>
+<script src="data/world-cup-players.js"></script>
+<script src="data/world-cup-squads.js"></script>
+<script src="rugby.js"></script>
+<script>worldCup();</script>
+```
