@@ -1,0 +1,20 @@
+```{=html}
+<div class="media-list">
+<% for (const item of items) { %>
+<div class="media-entry" <%= metadataAttrs(item) %>>
+  <p class="media-type"><%= item.date %><% if (item["date-modified"] && item["date-modified"] !== "Invalid Date") { %> · updated <%= item["date-modified"] %><% } %></p>
+  <p class="media-title"><a href="<%- item.path %>"><%= item.title %></a></p>
+<% if (item.description) { %>
+  <p class="media-meta"><%= item.description %></p>
+<% } %>
+<% if (item.links) { %>
+  <p class="pub-links">
+<% for (const link of item.links) { %>
+    <a href="<%- link.href %>"><%= link.text %></a>
+<% } %>
+  </p>
+<% } %>
+</div>
+<% } %>
+</div>
+```

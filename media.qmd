@@ -50,26 +50,4 @@ I provided the scientific expertise for this documentary produced by ARTE.
   </p>
 </div>
 
-<div class="media-entry">
-  <p class="media-type">Interactive website · Rugby</p>
-  <p class="media-title">120 years of French rugby on a map</p>
-  <p class="media-meta">Les Bleus, a worldwide team · 2023, updated 2026</p>
-  <p class="pub-links">
-    <a href="maps/french-rugby.html">Interactive map</a>
-    <a href="2009-09-13-xvdefrance/index.html">Read more</a>
-    <a href="https://github.com/jmigozzi/xvdefrance">Repository</a>
-  </p>
-</div>
-
-<div class="media-entry">
-  <p class="media-type">Interactive website · Rugby</p>
-  <p class="media-title">Mapping the 2023 Rugby World Cup</p>
-  <p class="media-meta">675 players, 20 teams, 33 countries · 2023</p>
-  <p class="pub-links">
-    <a href="maps/rugby-world-cup-2023.html">Interactive map</a>
-    <a href="2009-09-15-worldcupsquads/index.html">Read more</a>
-    <a href="https://github.com/jmigozzi/rwcsquads2023">Repository</a>
-  </p>
-</div>
-
 </div>

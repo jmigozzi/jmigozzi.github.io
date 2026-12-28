@@ -1,9 +1,14 @@
 ---
-title: "Mapping the 2023 rugby World Cup"
+title: "Mapping the 2023 Rugby World Cup"
 description: "675 players, 20 teams, 33 countries"
 author:
   - name: Julien Migozzi
 date: "09-15-2023"
+links: # shown under the note on the Rugby page
+  - text: Interactive map
+    href: /maps/rugby-world-cup-2023.html
+  - text: Repository
+    href: https://github.com/jmigozzi/rwcsquads2023
 categories: [Rugby] # self-defined categories
 image: preview.png
 draft: false # 

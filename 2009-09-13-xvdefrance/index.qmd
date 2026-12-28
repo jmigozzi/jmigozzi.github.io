@@ -5,6 +5,11 @@ author:
   - name: Julien Migozzi
 date: "09-13-2023"
 date-modified: "12-24-2026"
+links: # shown under the note on the Rugby page
+  - text: Interactive map
+    href: /maps/french-rugby.html
+  - text: Repository
+    href: https://github.com/jmigozzi/xvdefrance
 categories: [Rugby] # self-defined categories
 image: preview.jpg
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!

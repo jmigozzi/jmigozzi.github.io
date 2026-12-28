@@ -36,6 +36,8 @@ website:
         text: Atlas of Finance
       - href: media.qmd
         text: Media
+      - href: rugby/index.qmd
+        text: Rugby
       - href: cv/index.qmd
         text: CV
   page-footer:

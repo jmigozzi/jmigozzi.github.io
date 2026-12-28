@@ -1,0 +1,2 @@
+# Applies to every note in this folder: only the title and the date are shown at the top (see "Rugby notes" in academic.css)
+body-classes: rugby-note

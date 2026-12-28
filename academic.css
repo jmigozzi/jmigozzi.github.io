@@ -197,8 +197,15 @@ blockquote p + p { margin-top: -0.4rem; font-family: var(--sans); color: var(--m
 .media-entry p { margin: 0; }
 .media-type, .media-meta { font-family: var(--sans); color: var(--muted); font-size: 1rem; }
 .media-title { font-size: 1.125rem; font-weight: 600; line-height: 1.35; }
+.media-title a { font-weight: inherit; }
 .media-list iframe { max-width: 100%; border: 0; }
 .media-list .quarto-video { margin: 1rem 0; }
+
+/* Rugby notes: only the date under the title */
+.rugby-note #title-block-header .quarto-title-meta-heading,
+.rugby-note #title-block-header .quarto-categories,
+.rugby-note #title-block-header .description { display: none; }
+.rugby-note #title-block-header .quarto-title-meta { margin-top: 0.5rem; }
 
 /* CV */
 .button { display: inline-block; font-family: var(--sans); font-weight: 600; background: var(--accent); color: #fff; text-decoration: none; padding: 0.6rem 1.1rem; border-radius: 3px; }

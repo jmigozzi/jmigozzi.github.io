@@ -1,0 +1,20 @@
+---
+title: "Rugby"
+description: "Notes and maps about rugby by Julien Migozzi."
+page-layout: full
+body-classes: hide-title
+toc: false
+listing:
+  id: notes
+  template: notes.ejs
+  # New notes: add a folder here, e.g. rugby/my-note/index.qmd. They are listed automatically.
+  contents:
+    - "*/index.qmd"
+    - "../2009-09-13-xvdefrance/index.qmd"
+    - "../2009-09-15-worldcupsquads/index.qmd"
+  sort: "date desc"
+  date-format: "D MMMM YYYY"
+---
+
+::: {#notes}
+:::
