@@ -1,5 +1,5 @@
 ---
-title: "Planet Rugby"
+title: "Planetary Rugby"
 description: "Mapping the globalization of rugby, one dot at a time"
 date: "12-28-2026" # month-day-year
 image: planet_rugby.webp # preview picture on the Rugby page
